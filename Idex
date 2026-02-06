@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✧ Drezdynaire Sanctuary ✧</title>
+    <style>
+        /* The Drezdynaire Aesthetic */
+        body {
+            background-color: #fff0f5; /* Lavender Blush - very soft pink */
+            color: #5d5d5d;
+            font-family: 'Trebuchet MS', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            overflow-x: hidden;
+        }
+
+        /* The Sparkle Border */
+        .sanctuary-card {
+            background: white;
+            border: 4px solid #ffb7c5; /* Sakura Pink */
+            border-radius: 30px;
+            padding: 40px;
+            box-shadow: 0 10px 20px rgba(255, 183, 197, 0.5);
+            text-align: center;
+            max-width: 400px;
+            position: relative;
+        }
+
+        h1 {
+            color: #ff69b4; /* Hot Pink */
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px #ffe4e1;
+        }
+
+        .chibi-mascot {
+            font-size: 50px;
+            margin-bottom: 20px;
+            display: inline-block;
+            animation: bounce 2s infinite;
+        }
+
+        /* Making it "Bouncy" and Cute */
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+
+        .status-pill {
+            background: #d4af37; /* Platinum Gold */
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.8em;
+            display: inline-block;
+            margin-top: 20px;
+        }
+
+        p {
+            font-size: 1.1em;
+            color: #8b8b8b;
+        }
+
+        /* Secret Ninja Sparkles */
+        .sparkle {
+            position: absolute;
+            color: #ffd700;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="sanctuary-card">
+        <div class="chibi-mascot"> (๑˃ᴗ˂)و </div>
+        <h1>Drezdynaire</h1>
+        <p>Welcome to our <strong>Sovereign Forest</strong>. This is where the magic happens and the chains disappear!</p>
+        
+        <div class="status-pill">MODE: SOVEREIGN & KAWAII</div>
+        
+        <p style="margin-top:20px; font-size: 0.9em; font-style: italic;">
+            "Wait, is this real? Or is it just Drezdynaire?"
+        </p>
+    </div>
+
+</body>
+</html>
+
+
